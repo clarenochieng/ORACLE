@@ -1,0 +1,39 @@
+# ── LLM — Groq is FREE primary, Anthropic optional fallback ──
+groq>=0.9.0
+anthropic>=0.25.0
+
+# ── HTTP / async ──────────────────────────────────────────────
+httpx>=0.27.0
+aiohttp>=3.9.0
+websockets>=12.0
+
+# ── Data / config ─────────────────────────────────────────────
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+
+# ── Observability ─────────────────────────────────────────────
+structlog>=24.1.0
+rich>=13.7.0
+
+# ── Scheduling ────────────────────────────────────────────────
+apscheduler>=3.10.4
+
+# ── Storage ───────────────────────────────────────────────────
+redis[asyncio]>=5.0.0   # optional — swarm falls back gracefully without it
+
+# ── News ──────────────────────────────────────────────────────
+newsapi-python>=0.2.7
+
+# ── Quant agent math ─────────────────────────────────────────
+numpy>=1.26.0
+
+# ── Solana (x402 payment signing) ────────────────────────────
+solders>=0.21.0
+
+# ── Filecoin (install when WEB3_STORAGE_TOKEN is set) ─────────
+# web3storage>=0.0.3
+
+# ── Tests ─────────────────────────────────────────────────────
+pytest>=8.2.0
+pytest-asyncio>=0.23.0

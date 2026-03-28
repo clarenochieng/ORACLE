@@ -1,0 +1,30 @@
+# ── Secrets — never commit these ──────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+id_rsa*
+
+# ── Node ──────────────────────────────────────────────────
+node_modules/
+dist/
+.npm/
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# ── Solana / Anchor ───────────────────────────────────────
+target/
+.anchor/
+test-ledger/
+
+# ── OS / editor ───────────────────────────────────────────
+.DS_Store
+*.swp
+.idea/
+.vscode/settings.json

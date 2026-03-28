@@ -1,0 +1,96 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: #0d0d1a;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brandGlyph {
+  font-size: 22px;
+}
+
+.brandName {
+  font-size: 18px;
+  font-weight: 800;
+  color: #e2e8f0;
+  letter-spacing: 2px;
+}
+
+.brandSub {
+  font-size: 11px;
+  color: #4b5563;
+  letter-spacing: 0.5px;
+}
+
+.stats {
+  display: flex;
+  gap: 24px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statIcon {
+  color: #6b7280;
+}
+
+.statValue {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rightCluster {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.zenLink {
+  font-size: 12px;
+  font-weight: 700;
+  color: #7c3aed;
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  padding: 5px 12px;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: 8px;
+  background: rgba(124, 58, 237, 0.08);
+  transition: all 0.2s ease;
+}
+
+.zenLink:hover {
+  color: #c4b5fd;
+  border-color: rgba(196, 181, 253, 0.5);
+  background: rgba(124, 58, 237, 0.18);
+  box-shadow: 0 0 12px rgba(124, 58, 237, 0.3);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}

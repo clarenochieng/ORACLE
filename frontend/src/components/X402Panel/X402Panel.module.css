@@ -1,0 +1,186 @@
+.panel {
+  background: linear-gradient(135deg, #0e0e1a 0%, #110d1f 100%);
+  border: 1px solid rgba(124, 58, 237, 0.25);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #a78bfa;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.15);
+}
+
+.icon {
+  font-size: 14px;
+}
+
+.protocolLink {
+  margin-left: auto;
+  color: #7c3aed;
+  text-decoration: none;
+  font-size: 10px;
+  opacity: 0.7;
+  transition: opacity 0.15s;
+}
+.protocolLink:hover { opacity: 1; }
+
+/* Stats row */
+.statsRow {
+  display: flex;
+  gap: 1px;
+  background: rgba(124, 58, 237, 0.1);
+  border-bottom: 1px solid rgba(124, 58, 237, 0.1);
+}
+
+.statBox {
+  flex: 1;
+  padding: 12px 10px;
+  text-align: center;
+  background: #0e0e1a;
+}
+
+.statValue {
+  font-size: 18px;
+  font-weight: 700;
+  color: #e2e8f0;
+  font-variant-numeric: tabular-nums;
+}
+
+.statAccent {
+  color: #a78bfa;
+}
+
+.statLabel {
+  font-size: 9px;
+  color: #4b5563;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+  text-transform: uppercase;
+}
+
+/* Price info */
+.priceInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: rgba(124, 58, 237, 0.05);
+  border-bottom: 1px solid rgba(124, 58, 237, 0.08);
+}
+
+.priceTag {
+  font-size: 12px;
+  font-weight: 600;
+  color: #a78bfa;
+  font-family: monospace;
+}
+
+.network {
+  font-size: 10px;
+  color: #6b7280;
+  background: rgba(124, 58, 237, 0.12);
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+/* Ledger */
+.ledger {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 300px;
+}
+
+.ledgerHeader {
+  padding: 8px 16px 4px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #4b5563;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.ledgerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  transition: background 0.15s;
+}
+
+.ledgerRow:hover {
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.payerIcon {
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.payerBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.payerTop {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.payerName {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.payAmount {
+  font-size: 12px;
+  font-weight: 700;
+  color: #a78bfa;
+  font-family: monospace;
+}
+
+.payAge {
+  margin-left: auto;
+  font-size: 10px;
+  color: #4b5563;
+}
+
+.paySig {
+  font-size: 10px;
+  color: #4b5563;
+  margin-top: 2px;
+}
+
+.sigText {
+  font-family: monospace;
+  color: #6b5cf6;
+}
+
+/* Footer */
+.footer {
+  padding: 8px 16px;
+  font-size: 9px;
+  color: #374151;
+  text-align: center;
+  border-top: 1px solid rgba(124, 58, 237, 0.08);
+}
+
+.empty {
+  padding: 20px 16px;
+  text-align: center;
+  color: #374151;
+  font-size: 12px;
+}

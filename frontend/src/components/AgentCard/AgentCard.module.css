@@ -1,0 +1,107 @@
+.card {
+  background: #12121e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-left: 3px solid var(--agent-color, #6b7280);
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: var(--agent-color, #6b7280);
+  background: #16162a;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.rank {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7280;
+  min-width: 22px;
+}
+
+.emoji {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.nameBlock {
+  flex: 1;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.personality {
+  font-size: 11px;
+  color: #6b7280;
+  text-transform: capitalize;
+  margin-top: 2px;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--agent-color, #6b7280);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--agent-color, #6b7280);
+  border-radius: 4px;
+  padding: 2px 5px;
+  letter-spacing: 0.5px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statValue {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.progressBar {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--agent-color, #6b7280);
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
